@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">PrefinalExam</string>
+    <string name="maybuena">Maybuena</string>
+    <string name="forward_icon">forward icon</string>
+    <string name="chat_info">Chat Info</string>
+    <string name="wallet">Wallet</string>
+    <string name="savings">Savings</string>
+    <string name="credit">Credit</string>
+    <string name="cards">Cards</string>
+    <string name="loans">Loans</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="cash_in">Cash In</string>
+    <string name="send">Send</string>
+    <string name="_20_000_00">20,000.00</string>
+    <string name="color_mode">Color Mode</string>
+    <string name="bank_account">Bank Account</string>
+    <string name="bank_transfer">Bank Transfer</string>
+</resources>
